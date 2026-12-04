@@ -1,0 +1,6 @@
+{
+  "name": "StockChef AI",
+  "description": "Excellence Begins in the Kitchen. Five-star hotel culinary management, AI ingredient recognition, curated chef recipes, smart alerts, and ChefMate AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
